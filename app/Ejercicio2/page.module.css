@@ -1,0 +1,88 @@
+.main {
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: 'Inter', sans-serif;
+  padding: 2rem;
+}
+
+.main h1 {
+  text-align: center;
+  color: #003f7f;
+  margin-bottom: 2rem;
+}
+
+.container__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.5rem;
+}
+
+.container__list h2 {
+  grid-column: 1/-1;
+  text-align: center;
+  color: #003f7f;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+.card h3 {
+  text-align: center;
+  color: #003f7f;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #fdb913;
+  padding-bottom: .5rem;
+}
+
+.jugador {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.jugador:last-child {
+  border-bottom: none;
+}
+
+.foto {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #003f7f;
+}
+
+.jugador strong {
+  color: #003f7f;
+  display: block;
+  margin-bottom: .4rem;
+}
+
+.jugador p {
+  margin: 2px 0;
+  color: #555;
+}
+
+.volver {
+  align-self: flex-start;
+  margin-bottom: 1.5rem;
+  margin-left: 2rem;
+  color: #003f7f;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.2s;
+}
+
+.volver:hover {
+  color: #fdb913;
+}
